@@ -101,7 +101,6 @@ The project uses different toolchains for the desktop application and camera fir
 - MIPS32 cross-compilation toolchain
 - Camera-specific Linux development environment
 - OpenIMP
-- uvgRTP
 
 The firmware targets the hardware and software environment of the Netview NI-3421 camera. Building it requires an appropriate cross-compilation environment.
 
